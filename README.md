@@ -2,7 +2,7 @@
 - 👀 I’m interested in programming and designing
 - 🌱 I’m currently learning css and html
 - 💞️ I’m looking to collaborate in a company
-- 📫 How to reach me? Well, it's easy, My mail is matescioscia@gmail.com and my phone number is +54 1164840645
+- 📫 How to reach me? Send me a message on [LinkedIn](https://www.linkedin.com/in/mateo-scioscia-1b2060200/)
 
 <!---
 MateoScioscia/MateoScioscia is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
